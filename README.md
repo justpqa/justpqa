@@ -28,7 +28,3 @@ Feel free to look around and give any suggestions on any of my project. ^^
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-
-<p float="row">
- <img class="img" src="https://github-readme-stats.vercel.app/api?username=justpqa&show_icons=true&theme=dark" width = 49.5%/>
-</p>
