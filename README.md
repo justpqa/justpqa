@@ -2,7 +2,7 @@
 My name is Anh Phan and I am currently studying Data Science at University of Pennsylvania, and just graduated from St. Olaf College in Mathematics. My interest is spanned across ✨ Math ✨ (Absolutely!), Data Science, Machine Learning, ..., I just simply a believer of using numbers into real world problems. 
 I am currently focusing on Applied Math and Data Science, especially on application of ML in finance, text analytics, etc..
 
-Feel free to look around and give any suggestions on any of my project. You can also check out some of my research work on my [personal blog]([justpqa.github.io](https://justpqa.github.io/))^^
+Feel free to look around and give any suggestions on any of my project. You can also check out some of my research work on my [personal blog](https://justpqa.github.io/)^^
 
 ### Some of the tools that I use:
 #### For my work:
